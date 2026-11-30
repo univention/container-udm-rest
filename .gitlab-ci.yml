@@ -4,7 +4,7 @@
 ---
 include:
   - project: "univention/dev/nubus-for-k8s/common-ci"
-    ref: "v1.72.2"
+    ref: "v1.73.0"
     file:
       - "defaults/stages.yaml"
       - "defaults/nubus-workflow.yaml"
@@ -16,7 +16,7 @@ include:
       - "jobs/check-debian-updates.yaml"
       - "templates/sonarqube.yaml"
       - "templates/compose-test.yaml"
-  - component: "$CI_SERVER_FQDN/univention/dev/nubus-for-k8s/common-ci/vul-man@v1.72.2"
+  - component: "$CI_SERVER_FQDN/univention/dev/nubus-for-k8s/common-ci/vul-man@v1.73.0"
 
 variables:
   RENOVATE_USER_ID: "1393"
