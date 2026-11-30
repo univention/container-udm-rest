@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.47.1](https://git.knut.univention.de/univention/dev/nubus-for-k8s/udm-rest-api/compare/v0.47.0...v0.47.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **docker:** Install the OAUTHBEARER SASL plugin as a package ([442cbdc](https://git.knut.univention.de/univention/dev/nubus-for-k8s/udm-rest-api/commit/442cbdcfe7f183372cc9075cbaec4ba890a5423e)), closes [univention/dev/nubus-for-k8s/udm-rest-api#23](https://git.knut.univention.de/univention/dev/nubus-for-k8s/udm-rest-api/issues/23)
+
 ## [0.47.0](https://git.knut.univention.de/univention/dev/nubus-for-k8s/udm-rest-api/compare/v0.46.15...v0.47.0) (2026-11-26)
 
 
