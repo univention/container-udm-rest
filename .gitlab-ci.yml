@@ -4,7 +4,7 @@
 ---
 include:
   - project: "univention/dev/nubus-for-k8s/common-ci"
-    ref: "v1.73.0"
+    ref: "v1.74.0"
     file:
       - "defaults/stages.yaml"
       - "defaults/nubus-workflow.yaml"
@@ -12,11 +12,12 @@ include:
       - "jobs/lint-commit-messages.yaml"
       - "jobs/semantic-release-env.yaml"
       - "jobs/container-build-external-buildkit.yaml"
+      - "jobs/container-check-sbom-dist-packages.yaml"
       - "jobs/package-and-publish-helm-charts-external.yaml"
       - "jobs/check-debian-updates.yaml"
       - "templates/sonarqube.yaml"
       - "templates/compose-test.yaml"
-  - component: "$CI_SERVER_FQDN/univention/dev/nubus-for-k8s/common-ci/vul-man@v1.73.0"
+  - component: "$CI_SERVER_FQDN/univention/dev/nubus-for-k8s/common-ci/vul-man@v1.74.0"
 
 variables:
   RENOVATE_USER_ID: "1393"
@@ -52,6 +53,11 @@ container-malware-scan:
 container-sign-external:
   parallel:
     matrix: *build-matrix
+
+container-check-sbom-dist-packages:
+  allow_failure: false
+  parallel:
+    matrix: *publish-matrix
 
 test-udm-rest:
   extends: ".compose-test"
