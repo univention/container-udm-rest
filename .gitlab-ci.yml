@@ -17,6 +17,11 @@ include:
       - "templates/sonarqube.yaml"
       - "templates/compose-test.yaml"
   - component: "$CI_SERVER_FQDN/univention/dev/nubus-for-k8s/common-ci/vul-man@v1.73.0"
+  # TODO: move the file into the include above once common-ci has a release with it.
+  - project: "univention/dev/nubus-for-k8s/common-ci"
+    ref: "isakov/pypi-in-sbom"
+    file:
+      - "jobs/container-check-sbom-dist-packages.yaml"
 
 variables:
   RENOVATE_USER_ID: "1393"
@@ -52,6 +57,10 @@ container-malware-scan:
 container-sign-external:
   parallel:
     matrix: *build-matrix
+
+container-check-sbom-dist-packages:
+  parallel:
+    matrix: *publish-matrix
 
 test-udm-rest:
   extends: ".compose-test"
