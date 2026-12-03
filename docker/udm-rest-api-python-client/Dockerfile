@@ -6,7 +6,7 @@
 
 
 ARG UCS_BASE_IMAGE=gitregistry.knut.univention.de/univention/dev/projects/ucs-base-image/ucs-base
-ARG UCS_BASE_IMAGE_TAG=5.2.7-build.20261126@sha256:b3ea4f3c1bcf55d860dd7e5b1643822f10d56dff1a9c2a83d7a3c80e45f22d16
+ARG UCS_BASE_IMAGE_TAG=5.2.7-build.20261203@sha256:a6d1a0de243c8c134d85fd84b0ecec3cef3d02269e3472079fbc6a2b0a3621c8
 
 FROM ${UCS_BASE_IMAGE}:${UCS_BASE_IMAGE_TAG} AS base
 
