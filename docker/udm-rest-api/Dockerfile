@@ -45,7 +45,6 @@ RUN chown _apt . && \
   apt-get --assume-yes --verbose-versions --no-install-recommends install \
   # used by the final stage to apply patches/
   patch \
-  python3-distutils \
   && \
   DEBIAN_FRONTEND=noninteractive \
   apt-get --assume-yes --verbose-versions --no-install-recommends install \
@@ -74,7 +73,6 @@ RUN chown _apt . && \
   univention-heimdal-common \
   univention-ldap-config-master \
   univention-management-console-module-udm \
-  univention-saml-schema \
   # telemetry sender and its dependencies
   univention-telemetry \
   python3-prometheus-client \
