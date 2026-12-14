@@ -135,6 +135,7 @@ WORKDIR /apt
 RUN chown _apt . && \
   DEBIAN_FRONTEND=noninteractive \
   apt-get --assume-yes --verbose-versions --no-install-recommends install \
+  adduser \
   libc-bin \
   libcurl3-gnutls \
   libsasl2-modules-oauthbearer \
