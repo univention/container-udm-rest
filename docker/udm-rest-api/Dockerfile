@@ -81,11 +81,11 @@ RUN chown _apt . && \
   # univention-portal module:
   # /usr/lib/python3/dist-packages/univention/udm/modules/portal.py
   apt-get download univention-portal && \
-  dpkg --force-depends --install univention-portal_6.*.deb && \
+  dpkg --force-depends --install univention-portal_7.*.deb && \
   # static www content, stylesheet, js, etc. without all dependencies
   apt-get download univention-directory-manager-rest && \
-  dpkg --force-depends --install univention-directory-manager-rest_12.*.deb && \
-  rm univention-directory-manager-rest_12.*.deb && \
+  dpkg --force-depends --install univention-directory-manager-rest_13.*.deb && \
+  rm univention-directory-manager-rest_13.*.deb && \
   dpkg-query -f '${Version}' -W python3-univention-directory-manager-rest > /version
 
 # Record all installed Debian packages owning at least one non-directory entry
