@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.47.5](https://git.knut.univention.de/univention/dev/nubus-for-k8s/udm-rest-api/compare/v0.47.4...v0.47.5) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** Update Base Image ([e876d93](https://git.knut.univention.de/univention/dev/nubus-for-k8s/udm-rest-api/commit/e876d93ccd2e1a496af4013c7bcf2f3221f52cc9)), closes [#0](https://git.knut.univention.de/univention/dev/nubus-for-k8s/udm-rest-api/issues/0)
+
 ## [0.47.4](https://git.knut.univention.de/univention/dev/nubus-for-k8s/udm-rest-api/compare/v0.47.3...v0.47.4) (2026-12-18)
 
 
